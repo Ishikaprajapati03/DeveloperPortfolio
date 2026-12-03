@@ -10,7 +10,7 @@ My student developer portfolio and coursework.
 
 ## Profiles
 - GitHub: https://github.com/Ishikaprajapati03
-- LinkedIn: https://www.linkedin.com/in/Ishika Prajapati /
+- LinkedIn: https://www.linkedin.com/in/ishika-prajapati-99b142410/ 
 
 ## Screenshots
 - [Backup demo](Screenshots/backup_demo.png)
