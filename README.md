@@ -16,3 +16,7 @@ My student developer portfolio and coursework.
 - [Backup demo](Screenshots/backup_demo.png)
 - [GitHub profile](Screenshots/github_profile.png)
 - [LinkedIn profile](Screenshots/linkedin_profile.png)
+
+## Live Portfolio Website
+
+[Visit my portfolio](https://ishikaprajapati03.github.io/DeveloperPortfolio/)
