@@ -1,0 +1,18 @@
+# DeveloperPortfolio
+
+My student developer portfolio and coursework.
+
+## Sections
+- [Linux](Linux/)
+- [ShellScripts](ShellScripts/)
+- [API](API/)
+- [Portfolio](Portfolio/)
+
+## Profiles
+- GitHub: https://github.com/Ishikaprajapati03
+- LinkedIn: https://www.linkedin.com/in/Ishika Prajapati /
+
+## Screenshots
+- [Backup demo](Screenshots/backup_demo.png)
+- [GitHub profile](Screenshots/github_profile.png)
+- [LinkedIn profile](Screenshots/linkedin_profile.png)
