@@ -1,0 +1,117 @@
+total 240
+drwxr-x---+  59 ishikaprajpati  staff   1888  2 Dec 21:23 .
+drwxr-xr-x    5 root            admin    160 19 Oct 06:52 ..
+drwxr-xr-x@   3 ishikaprajpati  staff     96 11 Nov 18:46 .agents
+drwxr-xr-x@   6 ishikaprajpati  staff    192 11 Nov 19:37 .cache
+-r--------    1 ishikaprajpati  staff      7 19 Oct 06:52 .CFUserTextEncoding
+drwxr-xr-x@  11 ishikaprajpati  staff    352 11 Nov 19:47 .claude
+-rw-------    1 ishikaprajpati  staff   3679 11 Nov 19:47 .claude.json
+drwxr-xr-x@   3 ishikaprajpati  staff     96 11 Nov 18:16 .codeium
+drwxr-xr-x@  50 ishikaprajpati  staff   1600  2 Dec 21:58 .codex
+drwxr-xr-x@   3 ishikaprajpati  staff     96 11 Nov 18:48 .conda
+drwxr-xr-x@   5 ishikaprajpati  staff    160 11 Nov 18:18 .config
+drwx------@   6 ishikaprajpati  staff    192  6 Nov 23:44 .copilot
+drwxr-xr-x@   5 ishikaprajpati  staff    160 11 Nov 18:16 .devin
+drwxr-xr-x@   3 ishikaprajpati  staff     96 11 Nov 18:16 .devin-shared
+-rw-r--r--@   1 ishikaprajpati  staff  28676  2 Dec 21:22 .DS_Store
+drwxr-xr-x   12 ishikaprajpati  staff    384 21 Nov 17:49 .git
+-rw-r--r--    1 ishikaprajpati  staff     29 13 Nov 20:48 .gitconfig
+drwxr-xr-x@   3 ishikaprajpati  staff     96 11 Nov 18:46 .hermes
+drwxr-xr-x@   5 ishikaprajpati  staff    160 11 Nov 19:37 .local
+drwxr-xr-x@   2 ishikaprajpati  staff     64 30 Nov 19:49 .matplotlib
+drwxr-xr-x    9 ishikaprajpati  staff    288 11 Nov 19:44 .ollama
+drwxr-xr-x@   3 ishikaprajpati  staff     96 11 Nov 18:45 .pinokio
+-rw-r--r--@   1 ishikaprajpati  staff     26 19 Oct 21:36 .profile
+drwx------+   5 ishikaprajpati  staff    160 30 Nov 19:34 .Trash
+drwxr-xr-x@   6 ishikaprajpati  staff    192  6 Nov 23:49 .vscode
+drwxr-xr-x@   3 ishikaprajpati  staff     96 19 Oct 21:33 .vscode-shared
+-rw-r--r--@   1 ishikaprajpati  staff    213  9 Nov 16:29 .zprofile
+-rw-r--r--@   1 ishikaprajpati  staff     47 20 Oct 12:41 .zprofile.pysave
+-rw-------    1 ishikaprajpati  staff  38816  2 Dec 21:23 .zsh_history
+drwx------   26 ishikaprajpati  staff    832  2 Dec 21:23 .zsh_sessions
+-rw-r--r--@   1 ishikaprajpati  staff    108 11 Nov 19:20 .zshrc
+drwxr-xr-x    4 ishikaprajpati  staff    128 10 Nov 20:50 apna college
+drwxr-xr-x    3 ishikaprajpati  staff     96 11 Nov 19:45 Applications
+-rw-r--r--    1 ishikaprajpati  staff    548 30 Oct 19:30 buggy_script.sh
+drwxr-xr-x    4 ishikaprajpati  staff    128 17 Nov 15:24 cs
+drwxr-xr-x    4 ishikaprajpati  staff    128 30 Oct 18:50 cse103_backups
+drwxr-xr-x    7 ishikaprajpati  staff    224 13 Nov 21:04 cse103_lab
+-rwxr-xr-x    1 ishikaprajpati  staff    449 30 Oct 19:31 defensive_script.sh
+drwx------@ 122 ishikaprajpati  staff   3904  2 Dec 21:18 Desktop
+drwxr-xr-x    9 ishikaprajpati  staff    288 29 Nov 14:37 developer-portfolio
+drwx------@   4 ishikaprajpati  staff    128 11 Nov 19:40 Documents
+drwx------+  38 ishikaprajpati  staff   1216 29 Nov 14:48 Downloads
+-rwxr-xr-x    1 ishikaprajpati  staff    528 30 Oct 19:31 fixed_script.sh
+drwx------@  88 ishikaprajpati  staff   2816 29 Nov 13:39 Library
+-rw-r--r--    1 ishikaprajpati  staff     59 13 Nov 21:01 main.py
+drwx------    4 ishikaprajpati  staff    128 12 Nov 22:15 Movies
+drwx------+   6 ishikaprajpati  staff    192  9 Nov 15:57 Music
+drwx------+   6 ishikaprajpati  staff    192 20 Oct 11:51 Pictures
+drwxr-xr-x@  30 ishikaprajpati  staff    960 11 Nov 18:50 pinokio
+drwxr-xr-x@   3 ishikaprajpati  staff     96 21 Nov 18:03 Postman
+drwxr-xr-x    4 ishikaprajpati  staff    128 20 Oct 20:44 Projects
+drwxr-xr-x+   4 ishikaprajpati  staff    128 19 Oct 06:52 Public
+drwxr-xr-x    2 ishikaprajpati  staff     64 30 Nov 19:34 python capstone
+drwxr-xr-x    3 ishikaprajpati  staff     96 22 Oct 12:38 python practical
+drwxr-xr-x    4 ishikaprajpati  staff    128 30 Nov 19:37 python projrct
+drwxr-xr-x    3 ishikaprajpati  staff     96 26 Nov 13:09 python test
+drwxr-xr-x    3 ishikaprajpati  staff     96 19 Oct 21:35 python.py
+-rw-r--r--    1 ishikaprajpati  staff     22 13 Nov 20:58 README.md
+-rw-r--r--@   1 ishikaprajpati  staff      0  9 Nov 16:31 yu.py
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+ishikaprajpati   27443  11.7  2.4 1949284208 409504   ??  S     9:12PM   1:47.26 /Applications/ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/158.0.8127.89/Helpers/Codex (Aperitif).app/Contents/MacOS/Codex (Aperitif) --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-GB --service-sandbox-type=none --user-data-dir=/Users/ishikaprajpati/Library/Application Support/Codex --standard-schemes=app,codex-sandbox --service-worker-schemes=codex-sandbox --secure-schemes=app,codex-sandbox --fetch-schemes=app,codex-sandbox --cors-schemes=codex-sandbox --streaming-schemes=app,codex-sandbox --code-cache-schemes=app --shared-files --metrics-shmem-handle=1752395122,r,15906226891120674775,5908891108818199943,524288 --field-trial-handle=1718379636,r,14660905743294527438,6030423663937135551,262144 --enable-features=DevToolsWebMCPSupport,DocumentPolicyIncludeJSCallStacksInCrashReports,ReportStuckThrottle --disable-features=ApiGlicPrivate,DropInputEventsWhilePaintHolding,OwlNativeCaret,WebUIOmniboxAimPopup,WebUIOmniboxPopup --variations-seed-version --pseudonymization-salt-handle=1935764596,r,4684588570047296056,12647202495474202766,4 --trace-process-track-uuid=3190708993808206286
+ishikaprajpati   27396   3.6  1.4 1949258768 226592   ??  S     9:11PM   1:01.86 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/158.0.8127.38/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --metrics-client-id=98cf9385-3646-46b0-a13e-1043ea1628a0 --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=130 --launch-time-ticks=98208767674 --shared-files --metrics-shmem-handle=1752395122,r,625871693585723245,15399214529185273519,1572864 --field-trial-handle=1718379636,r,14696419750244742633,18299131587492210645,262144 --variations-seed-version=20261129-220842.066000-production --pseudonymization-salt-handle=1935764596,r,10218476249010455216,9320523251148120122,4 --trace-process-track-uuid=3190709108127311864 --seatbelt-client=152
+_windowserver      168   0.8  0.9 436141744 156512   ??  Ss   16Nov26 119:36.59 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+root               148   0.7  0.2 435366512  25456   ??  Ss   16Nov26   4:27.03 /usr/libexec/dasd
+ishikaprajpati   32080   0.7  0.8 435812976 126512   ??  S     9:54PM   0:08.52 /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+ishikaprajpati   26979   0.6  1.1 486590064 183872   ??  S     8:06PM   2:04.53 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/158.0.8127.38/Helpers/Google Chrome Helper (Aperitif).app/Contents/MacOS/Google Chrome Helper (Aperitif) --type=gpu-process --gpu-recent-crash-count=0 --metrics-client-id=98cf9385-3646-46b0-a13e-1043ea1628a0 --gpu-preferences=WAAAAAAAAACgAACBAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --metrics-shmem-handle=1752395122,r,14514548774708783543,10872970717202417094,262144 --field-trial-handle=1718379636,r,14696419750244742633,18299131587492210645,262144 --variations-seed-version=20261129-220842.066000-production --pseudonymization-salt-handle=1935764596,r,10218476249010455216,9320523251148120122,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=34
+ishikaprajpati   27431   0.4  3.4 1951264496 572496   ??  R     9:12PM   2:51.44 /Applications/ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/158.0.8127.89/Helpers/Codex (Aperitif Renderer).app/Contents/MacOS/Codex (Aperitif Renderer) --type=renderer --user-data-dir=/Users/ishikaprajpati/Library/Application Support/Codex --standard-schemes=app,codex-sandbox --service-worker-schemes=codex-sandbox --secure-schemes=app,codex-sandbox --fetch-schemes=app,codex-sandbox --cors-schemes=codex-sandbox --streaming-schemes=app,codex-sandbox --code-cache-schemes=app --owl-scoped-user-agent-additional-hosts=openai.com,chatgpt.com,chatgpt.site,chatgpt-team.site --owl-scoped-user-agent-prefix=CodexBrowser --start-stack-profiler --enable-blink-features=WebMCP,FocusgroupV2 --disable-blink-features=ReplacedNormalFlowStackingInlinePaint --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=5 --launch-time-ticks=98273817079 --shared-files --metrics-shmem-handle=1752395122,r,8420578999107533368,17523948447953711853,1572864 --field-trial-handle=1718379636,r,14660905743294527438,6030423663937135551,262144 --enable-features=DevToolsWebMCPSupport,DocumentPolicyIncludeJSCallStacksInCrashReports,ReportStuckThrottle --disable-features=ApiGlicPrivate,DropInputEventsWhilePaintHolding,OwlNativeCaret,WebUIOmniboxAimPopup,WebUIOmniboxPopup --variations-seed-version --pseudonymization-salt-handle=1935764596,r,4684588570047296056,12647202495474202766,4 --trace-process-track-uuid=3190708990997080739 --seatbelt-client=168 --force-fieldtrials=WebRTC-Sctp-Snap/Enabled/WebRTC-IceHandshakeDtls/Enabled/WebRTC-ForceDtls13/Enabled/
+ishikaprajpati   27418   0.4  0.5 486193664  75936   ??  S     9:12PM   0:05.06 /Applications/ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/158.0.8127.89/Helpers/Codex (Aperitif).app/Contents/MacOS/Codex (Aperitif) --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --owl-scoped-user-agent-additional-hosts=openai.com,chatgpt.com,chatgpt.site,chatgpt-team.site --owl-scoped-user-agent-prefix=CodexBrowser --user-data-dir=/Users/ishikaprajpati/Library/Application Support/Codex --standard-schemes=app,codex-sandbox --service-worker-schemes=codex-sandbox --secure-schemes=app,codex-sandbox --fetch-schemes=app,codex-sandbox --cors-schemes=codex-sandbox --streaming-schemes=app,codex-sandbox --code-cache-schemes=app --start-stack-profiler --shared-files --metrics-shmem-handle=1752395122,r,865515125632020005,1876900667604395355,524288 --field-trial-handle=1718379636,r,14660905743294527438,6030423663937135551,262144 --enable-features=DevToolsWebMCPSupport,DocumentPolicyIncludeJSCallStacksInCrashReports,ReportStuckThrottle --disable-features=ApiGlicPrivate,DropInputEventsWhilePaintHolding,OwlNativeCaret,WebUIOmniboxAimPopup,WebUIOmniboxPopup --variations-seed-version --pseudonymization-salt-handle=1935764596,r,4684588570047296056,12647202495474202766,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=50
+ishikaprajpati   27400   0.3  2.7 1961751008 460704   ??  S     9:12PM   1:13.65 /Applications/ChatGPT.app/Contents/MacOS/ChatGPT
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   460Gi    15Gi   332Gi     5%    459k  3.5G    0%   /
+devfs            198Ki   198Ki     0Bi   100%     686     0  100%   /dev
+/dev/disk3s6     460Gi   1.0Gi   332Gi     1%       1  3.5G    0%   /System/Volumes/VM
+/dev/disk3s2     460Gi    14Gi   332Gi     5%     510  3.5G    0%   /System/Volumes/Preboot
+/dev/disk3s4     460Gi   1.0Gi   332Gi     1%     495  3.5G    0%   /System/Volumes/Update
+/dev/disk1s2     550Mi   6.0Mi   528Mi     2%       1  5.4M    0%   /System/Volumes/xarts
+/dev/disk1s1     550Mi   5.9Mi   528Mi     2%      45  5.4M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     550Mi   5.6Mi   528Mi     2%     864  5.4M    0%   /System/Volumes/Hardware
+/dev/disk3s5     460Gi    93Gi   332Gi    22%    852k  3.5G    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/dev/disk2s1     5.0Gi   1.5Gi   3.5Gi    30%      50   37M    0%   /System/Volumes/Update/SFR/mnt1
+/dev/disk3s1     460Gi    15Gi   332Gi     5%    459k  3.5G    0%   /System/Volumes/Update/mnt1
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     6749.
+Pages active:                                 395826.
+Pages inactive:                               388923.
+Pages speculative:                              8133.
+Pages throttled:                                   0.
+Pages wired down:                             150577.
+Pages purgeable:                               14832.
+"Translation faults":                      313156115.
+Pages copy-on-write:                        11552760.
+Pages zero filled:                         278477764.
+Pages reactivated:                          15264749.
+Pages purged:                                2903349.
+File-backed pages:                            264271.
+Anonymous pages:                              528611.
+Pages stored in compressor:                   221581.
+Pages occupied by compressor:                  56643.
+Decompressions:                              9273812.
+Compressions:                               12987181.
+Pageins:                                    11592355.
+Pageouts:                                      86401.
+Swapins:                                       13447.
+Swapouts:                                      44432.
+Pages tagged:                                 135398.
+Pages tagged resident:                        123377.
+Pages tagged compressed:                       12021.
+Pages tag-storage:                             32768.
+Pages tag-storage holding tags:                 8237.
+Pages tag-storage free:                          157.
+Pages tag-storage non-tag pageable:            24300.
+Pages tag-storage non-tag wired:                  74.
+Bytes of compressed tags:                    1723072.
+Tagged compressions:                          522345.
+Tagged decompressions:                        455203.
